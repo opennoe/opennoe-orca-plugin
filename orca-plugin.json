@@ -4,8 +4,8 @@
   "execution": "declarative",
   "id": "opennoe",
   "name": "OpenNöe",
-  "version": "0.1.2",
-  "description": "Connect Orca agents to OpenNöe's hosted MCP server, a project memory your agents can read and write across sessions and tools. Sign in once with your OpenNöe account.",
+  "version": "0.1.3",
+  "description": "Connect Orca agents to OpenNöe's hosted MCP server, a project memory your agents can read and write across sessions and tools. After installing, open Settings → MCP servers and choose Sign in.",
   "author": {
     "name": "OpenNöe",
     "url": "https://opennoe.com"
@@ -14,6 +14,10 @@
   "homepage": "https://opennoe.com/connect",
   "license": "MIT",
   "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/shot-project.png",
+    "alt": "An example OpenNöe project with records written by ChatGPT, Claude Code and Codex"
+  },
   "screenshots": [
     {
       "path": "assets/shot-project.png",

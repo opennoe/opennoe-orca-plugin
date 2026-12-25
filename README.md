@@ -4,7 +4,7 @@ Connects Orca agents to the hosted [OpenNöe](https://opennoe.com) MCP server (`
 
 ## What this plugin adds
 
-- **MCP server `OpenNoe`**: listed under **Settings → MCP servers → From plugins**. Turn it on, then sign in with your OpenNöe account when Orca asks. Orca handles the sign-in (OAuth with a loopback callback).
+- **MCP server `OpenNoe`**: listed under **Settings → MCP servers → From plugins**. It is on as soon as the plugin is installed. Choose **Sign in** there and use your OpenNöe account. Orca handles the sign-in (OAuth with a loopback callback).
 - No API keys, no code, no background process. The plugin only declares the server address.
 
 ## Install
