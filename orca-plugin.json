@@ -4,7 +4,7 @@
   "execution": "declarative",
   "id": "opennoe",
   "name": "OpenNöe",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Connect Orca agents to OpenNöe's hosted MCP server, a project memory your agents can read and write across sessions and tools. Sign in once with your OpenNöe account.",
   "author": {
     "name": "OpenNöe",
@@ -14,6 +14,18 @@
   "homepage": "https://opennoe.com/connect",
   "license": "MIT",
   "icon": "assets/icon.png",
+  "screenshots": [
+    {
+      "path": "assets/shot-project.png",
+      "alt": "An example OpenNöe project with records written by ChatGPT, Claude Code and Codex",
+      "caption": "One project, records from several agents (sample data)"
+    },
+    {
+      "path": "assets/shot-decisions.png",
+      "alt": "Example decisions, each with its reason and the app that recorded it",
+      "caption": "Decisions keep their reason and who recorded them (sample data)"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.276"
   },
