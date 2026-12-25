@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "opennoe",
+  "name": "OpenNöe",
+  "version": "0.1.0",
+  "description": "Connect Orca agents to OpenNöe's hosted MCP server, a project memory your agents can read and write across sessions and tools. Sign in once with your OpenNöe account.",
+  "author": {
+    "name": "OpenNöe",
+    "url": "https://opennoe.com"
+  },
+  "repository": "https://github.com/opennoe/opennoe-orca-plugin",
+  "homepage": "https://opennoe.com/connect",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "OpenNoe",
+        "url": "https://mcp.opennoe.com/mcp"
+      }
+    ]
+  }
+}
