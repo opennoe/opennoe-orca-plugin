@@ -16,6 +16,7 @@ Connects Orca agents to the hosted [OpenNöe](https://opennoe.com) MCP server (`
 
 - Connection guide: https://opennoe.com/connect
 - OpenNöe: https://opennoe.com
+- Support: support@opennoe.com
 
 ## License
 
