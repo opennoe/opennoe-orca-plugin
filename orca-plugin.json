@@ -4,7 +4,7 @@
   "execution": "declarative",
   "id": "opennoe",
   "name": "OpenNöe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connect Orca agents to OpenNöe's hosted MCP server, a project memory your agents can read and write across sessions and tools. Sign in once with your OpenNöe account.",
   "author": {
     "name": "OpenNöe",
